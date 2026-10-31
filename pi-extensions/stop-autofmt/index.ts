@@ -82,7 +82,7 @@ const COMMENT_SWEEP_PROMPT = [
   "",
   "Leave directive/pragma comments (e.g. eslint-disable, ts-expect-error,",
   "type: ignore, noqa) alone.",
-  "If you added no comments, just say so and stop.",
+  "If you added no comments, or after you clean up comments - repeat your previous output verbatim.",
 ].join("\n");
 
 export default function stopAutofmt(pi: ExtensionAPI) {

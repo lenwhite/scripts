@@ -9,6 +9,7 @@ Takes the list of modified files as arguments (used for caching the reminder so 
 
 Meant to be used with the `stop-gate.py` script (which triggers this script) and the `claude_code_extract_touched_files.py` script (which provides the list of modified files).
 """
+
 import hashlib
 import sys
 import tempfile
@@ -28,7 +29,7 @@ without comments
 
 Leave directive/pragma comments (e.g. eslint-disable, ts-expect-error,
 type: ignore, noqa) alone.
-If you added no comments, just say so and stop."""
+If you added no comments, or after you clean up comments - repeat your previous output verbatim."""
 
 
 def marker_path(files: list[str]) -> Path:
